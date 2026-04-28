@@ -1,0 +1,15 @@
+body {
+    height: 100vh;
+    width: 100vh;
+position: relative;
+}
+div {
+    width: 400px;
+    height: 400px;
+    background-color: gray;
+}
+.nametag-base {
+    text-align: center;
+    font-size: 30px;
+    color: tomato;
+}
